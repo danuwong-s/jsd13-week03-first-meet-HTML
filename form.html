@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Form</title>
+  </head>
+  <body>
+    <h1>Mala-tang</h1>
+    <p>Order Here</p>
+    <form action="/api/Order" method="Post">
+      <p>ชื่อลูกค้า</p>
+      <label for="cname"> กรอกชื่อของคุณ :</label>
+      <input type="text" name="cname" required />
+      <p>เลือกน้ำซุป</p>
+      <label for="">
+        ซุปหมาล่า
+        <input type="radio" name="soup" checked />
+      </label>
+      <label for="">
+        ซุปหมาล่านมสด
+        <input type="radio" name="soup" checked />
+      </label>
+      <label for="">
+        ซุปกระดูกหมู
+        <input type="radio" name="soup" checked />
+      </label>
+      <br />
+      <p>เลือกของที่ชอบ</p>
+      <label for="">
+        เนื้อหมู
+        <input type="checkbox" name="meat" value="pork" />
+      </label>
+
+      <label for="">
+        เนื้อไก่
+        <input type="checkbox" name="meat" value="chicken" />
+      </label>
+
+      <label for="">
+        เห็ด
+        <input type="checkbox" name="vegetable" value="mushroom" />
+      </label>
+
+      <label for="">
+        ปวยเล้ง
+        <input type="checkbox" name="vegetable" value="spinach" />
+      </label>
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
